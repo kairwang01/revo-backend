@@ -1,5 +1,9 @@
 # Revo Backend API
 
+> **Author:** Jingxuan Xu — co-author of Revo · [github.com/Jingxx32](https://github.com/Jingxx32)
+> **Upstream source:** [Jingxx32/Revo_Backend](https://github.com/Jingxx32/Revo_Backend)
+> See [AUTHORS.md](./AUTHORS.md) for the full contributor list.
+
 ## Project Overview
 
 Revo is a dedicated platform for buying and selling second-hand electronics. This repository contains the server-side application, built using FastAPI and PostgreSQL. It operates as a high-performance REST API that handles the core business logic, from inventory management to transaction processing.
